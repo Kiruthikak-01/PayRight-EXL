@@ -11,6 +11,11 @@ It checks every bill line against two sets of CMS coding rules, using the rules 
 
 Every flag shows the rule ID, the table version used and a plain-English reason. Flags are leads for review, not proof of wrongdoing.
 
+## Demo videos
+
+- [Full walkthrough, 3 minutes](PayRight_full_demo.mp4)
+- [Short overview, 60 seconds](PayRight_demo.mp4)
+
 ## Run it
 
 Needs Python 3.10 or newer. Run these from the folder that contains `requirements.txt`.
@@ -124,8 +129,15 @@ bills -> group by patient + doctor + day -> pick that quarter's rules
 
 ## AI tools used
 
-We used **Claude (Anthropic)** to explain the problem, plan the design, and write the first version of the code, tests and this README. The engine itself makes no AI calls. **TODO: add what the team reviewed, changed and tested.**
+We used **Claude (Anthropic)** to explain the problem, plan the design, and write the first version of the code, tests and this README. The engine itself makes no AI calls. Claude also made the demo videos, and their voice is computer-generated (Kokoro text-to-speech).
 
 ## Team
 
-TODO: names and roles\n\n## Accounts\n\nUse "Create an account" on the sign-in page: name, working role, username and password. Passwords are stored only as salted hashes. In this prototype a person chooses their own role; a real deployment would need an administrator to approve it.\n
+- Kiruthika K
+- Vignesh MK
+- Kanisha S
+- Priya G
+
+## Accounts
+
+Use "Create an account" on the sign-in page: name, working role, username and password. Passwords are stored only as salted hashes. In this prototype a person chooses their own role; a real deployment would need an administrator to approve it.
