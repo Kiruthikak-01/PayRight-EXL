@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+data/raw/
+data/demo/
+data/*.csv
+data/custom_rules.json
+*.zip
+data/*.db*
+data/api_key.txt

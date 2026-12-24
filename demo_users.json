@@ -1,0 +1,5 @@
+[
+  {"username": "priya", "password": "review-2027", "name": "Priya", "role": "reviewer"},
+  {"username": "arun", "password": "rules-2027", "name": "Arun", "role": "rules"},
+  {"username": "meena", "password": "system-2027", "name": "Meena", "role": "it"}
+]
